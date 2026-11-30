@@ -14,14 +14,14 @@ vertical: ["creative", "agency", "ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 787
-  forks: 96
-  note: "~104 ngày tuổi, ~7.6 sao/ngày"
-  starsPerDay: 7.6
-  ageDays: 104
-  pushedAt: "2026-07-09"
+  stars: 7262
+  forks: 1005
+  note: "~248 ngày tuổi, ~29.3 sao/ngày"
+  starsPerDay: 29.3
+  ageDays: 248
+  pushedAt: "2026-11-30T11:07:48Z"
   archived: false
-  openIssues: 7
+  openIssues: 105
 standoutFeatures:
   - "Một pipeline liền mạch từ bản thảo tới thành phim: tách nhân vật & story graph, chia tập/nhịp truyện, sinh kịch bản, storyboard + khung hình đầu, lồng tiếng và dựng phim + xuất phụ đề."
   - "Giữ nhất quán nhân vật/bối cảnh xuyên tập nhờ Asset Library (nhân vật, cảnh, đạo cụ, giọng) và 'Director World / 3GS' khoá cấu trúc không gian, vị trí nhân vật và góc máy cho cùng một bối cảnh."

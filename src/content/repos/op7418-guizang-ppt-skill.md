@@ -17,9 +17,14 @@ vertical: ["creative", "agency"]
 
 maturity: "established"
 repoStats:
-  stars: 19083
-  forks: 1389
-  note: "~64 ngày tuổi, ~298.2 sao/ngày"
+  stars: 30652
+  forks: 2104
+  note: "~221 ngày tuổi, ~138.7 sao/ngày"
+  starsPerDay: 138.7
+  ageDays: 221
+  pushedAt: "2026-10-30T12:45:28Z"
+  archived: false
+  openIssues: 53
 standoutFeatures:
   - "Tạo single-file HTML slide deck cho agent environment như Claude Code và Codex."
   - "Có nhiều hướng layout như editorial magazine, Swiss design, social cover và image prompt."

@@ -14,14 +14,14 @@ vertical: ["creative"]
 
 maturity: "rising"
 repoStats:
-  stars: 15063
-  forks: 864
-  note: "~340 ngày tuổi, ~44.3 sao/ngày"
-  starsPerDay: 44.3
-  ageDays: 340
-  pushedAt: 2026-06-11T00:04:42Z
+  stars: 17148
+  forks: 1077
+  note: "~482 ngày tuổi, ~35.6 sao/ngày"
+  starsPerDay: 35.6
+  ageDays: 482
+  pushedAt: "2026-11-19T16:13:20Z"
   archived: false
-  openIssues: 123
+  openIssues: 153
 standoutFeatures:
   - "Cực nhẹ: các model từ 15M đến 80M tham số, dung lượng 25-80 MB, xây trên ONNX nên chạy được trên CPU mà không cần GPU."
   - "Có bản v0.8 với 3 kích cỡ model (15M, 40M, 80M) để cân bằng giữa nhẹ và chất lượng giọng."

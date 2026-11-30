@@ -11,8 +11,14 @@ vertical: ["seo", "agency", "creative", "ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 251
-  note: "Số sao lấy từ snapshot discovery của pipeline (GitHub API chưa fetch được trong lần soi này, chưa có tuổi repo/sao/ngày)."
+  stars: 429
+  forks: 53
+  note: "~231 ngày tuổi, ~1.9 sao/ngày"
+  starsPerDay: 1.9
+  ageDays: 231
+  pushedAt: "2026-11-28T17:02:16Z"
+  archived: false
+  openIssues: 2
 standoutFeatures:
   - "11 skill SEO đóng gói sẵn: page-audit, content-brief, write-content, improve-content, keyword-deep-dive, semantic-gap-analysis, eeat-audit, topic-cluster-planning, featured-snippet-optimizer, linkbuilding, expert-interview."
   - "Mỗi skill 'một input, agent tự làm phần nghiên cứu', kèm tài liệu tham chiếu nạp theo nhu cầu."

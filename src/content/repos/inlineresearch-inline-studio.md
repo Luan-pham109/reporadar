@@ -17,12 +17,12 @@ vertical: ["creative"]
 
 maturity: "pre-viral"
 repoStats:
-  stars: 168
-  forks: 35
-  note: "~39 ngày tuổi, ~4.3 sao/ngày"
-  starsPerDay: 4.3
-  ageDays: 39
-  pushedAt: 2026-07-20T05:14:20Z
+  stars: 597
+  forks: 74
+  note: "~172 ngày tuổi, ~3.5 sao/ngày"
+  starsPerDay: 3.5
+  ageDays: 172
+  pushedAt: "2026-11-30T06:24:49Z"
   archived: false
   openIssues: 0
 standoutFeatures:
