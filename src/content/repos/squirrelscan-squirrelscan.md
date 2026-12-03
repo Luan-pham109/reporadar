@@ -8,8 +8,14 @@ vertical: ["seo", "agency"]
 
 maturity: "rising"
 repoStats:
-  stars: 253
-  note: "Số sao lấy từ snapshot discovery của pipeline (GitHub API chưa fetch được trong lần soi này, chưa có tuổi repo/sao/ngày)."
+  stars: 339
+  forks: 41
+  note: "~332 ngày tuổi, ~1 sao/ngày"
+  starsPerDay: 1
+  ageDays: 332
+  pushedAt: "2026-11-30T05:24:47Z"
+  archived: false
+  openIssues: 121
 standoutFeatures:
   - "Hơn 260 quy tắc audit chia theo ~21 nhóm: SEO, performance, security, accessibility và 'agent experience'."
   - "Có nhóm audit riêng cho mức độ AI-ready (kiểm tra tương thích với GPTBot, Claude-User...), không chỉ SEO truyền thống."

@@ -11,12 +11,12 @@ vertical: ["seo", "agency"]
 
 maturity: "rising"
 repoStats:
-  stars: 125
-  forks: 37
-  note: "~174 ngày tuổi, ~0.7 sao/ngày"
+  stars: 223
+  forks: 61
+  note: "~322 ngày tuổi, ~0.7 sao/ngày"
   starsPerDay: 0.7
-  ageDays: 174
-  pushedAt: 2026-07-02T09:13:31Z
+  ageDays: 322
+  pushedAt: "2026-11-27T00:11:15Z"
   archived: false
   openIssues: 4
 standoutFeatures:

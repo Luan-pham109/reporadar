@@ -17,9 +17,14 @@ vertical: ["creative"]
 
 maturity: "established"
 repoStats:
-  stars: 12674
-  forks: 1378
-  note: "~215 ngày tuổi, ~58.9 sao/ngày"
+  stars: 13911
+  forks: 1474
+  note: "~372 ngày tuổi, ~37.4 sao/ngày"
+  starsPerDay: 37.4
+  ageDays: 372
+  pushedAt: "2026-11-28T16:02:30Z"
+  archived: false
+  openIssues: 2
 standoutFeatures:
   - "Tập hợp hơn 10.000 prompt có ảnh preview cho Nano Banana Pro."
   - "Có nhiều ngôn ngữ và nhiều nhóm style, tiện để tìm ý tưởng visual nhanh."

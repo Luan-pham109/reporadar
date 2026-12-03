@@ -11,12 +11,12 @@ vertical: ["ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 1133
-  forks: 58
-  note: "~564 ngày tuổi, ~2 sao/ngày"
-  starsPerDay: 2
-  ageDays: 564
-  pushedAt: 2026-06-30T11:36:42Z
+  stars: 1160
+  forks: 70
+  note: "~706 ngày tuổi, ~1.6 sao/ngày"
+  starsPerDay: 1.6
+  ageDays: 706
+  pushedAt: "2026-11-01T19:08:11Z"
   archived: false
   openIssues: 3
 standoutFeatures:
