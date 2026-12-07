@@ -8,14 +8,14 @@ vertical: ["agency", "creative", "ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 478
-  forks: 205
-  note: "~75 ngày tuổi, ~6.4 sao/ngày"
-  starsPerDay: 6.4
-  ageDays: 75
-  pushedAt: 2026-06-20T03:06:14Z
+  stars: 738
+  forks: 243
+  note: "~236 ngày tuổi, ~3.1 sao/ngày"
+  starsPerDay: 3.1
+  ageDays: 236
+  pushedAt: "2026-11-05T03:22:33Z"
   archived: false
-  openIssues: 3
+  openIssues: 4
 standoutFeatures:
   - "README mô tả 63 skill song ngữ, gồm 31 VN, 31 Global và design master, dùng cho nhiều agent/coding assistant."
   - "Có quickstart cho bash và PowerShell, cài global hoặc project, không bị khoá vào một app duy nhất."

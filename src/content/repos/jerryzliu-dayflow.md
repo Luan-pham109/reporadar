@@ -8,14 +8,14 @@ vertical: ["agency"]
 
 maturity: "pre-viral"
 repoStats:
-  stars: 6677
-  forks: 385
-  note: "~293 ngày tuổi, ~22.8 sao/ngày"
-  starsPerDay: 22.8
-  ageDays: 293
-  pushedAt: 2026-07-03T20:55:05Z
+  stars: 7550
+  forks: 480
+  note: "~440 ngày tuổi, ~17.2 sao/ngày"
+  starsPerDay: 17.2
+  ageDays: 440
+  pushedAt: "2026-12-04T11:38:31Z"
   archived: false
-  openIssues: 78
+  openIssues: 122
 standoutFeatures:
   - "Tự dựng dòng thời gian ngày làm việc từ hoạt động màn hình: hiểu bạn đang làm gì (code, xem YouTube, họp Slack) chứ không chỉ ghi tên app đang mở."
   - "Local-first, mã nguồn mở (MIT): recording và dữ liệu nằm trên máy bạn; có thể chọn chạy AI cục bộ qua Ollama/LM Studio thay vì gửi lên cloud."

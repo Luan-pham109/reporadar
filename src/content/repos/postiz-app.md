@@ -18,9 +18,14 @@ vertical: ["agency", "creative", "ecom"]
 # Đã kiểm chứng: 32k sao, ~3 năm tuổi. Không còn pre-viral nhưng tệp rộng vẫn rất đáng dùng.
 maturity: "established"
 repoStats:
-  stars: 32378
-  forks: 6024
-  note: "~3 năm tuổi"
+  stars: 43229
+  forks: 8337
+  note: "~1248 ngày tuổi, ~34.6 sao/ngày"
+  starsPerDay: 34.6
+  ageDays: 1248
+  pushedAt: "2026-12-07T10:41:42Z"
+  archived: false
+  openIssues: 224
 standoutFeatures:
   - "Gom nhiều mạng xã hội vào một lịch: Facebook, TikTok, Threads, YouTube, LinkedIn, X..."
   - "AI viết & gợi ý nội dung tích hợp sẵn."

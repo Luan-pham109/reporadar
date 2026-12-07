@@ -17,14 +17,14 @@ vertical: ["creative", "agency"]
 
 maturity: "established"
 repoStats:
-  stars: 33160
-  forks: 3086
-  note: "~117 ngày tuổi, ~283 sao/ngày"
-  starsPerDay: 283.4
-  ageDays: 117
-  pushedAt: "2026-07-05T05:11:17Z"
+  stars: 96895
+  forks: 9234
+  note: "~272 ngày tuổi, ~356.2 sao/ngày"
+  starsPerDay: 356.2
+  ageDays: 272
+  pushedAt: "2026-12-07T11:16:42Z"
   archived: false
-  openIssues: 96
+  openIssues: 290
 standoutFeatures:
   - "Định nghĩa video bằng HTML thuần + data attribute (data-start, data-duration, data-track-index) — không bắt buộc dùng React hay định dạng timeline riêng như các tool video-as-code khác."
   - "Render cố định (deterministic): cùng input ra cùng frame, cùng video — renderer seek từng khung trong headless Chrome rồi encode bằng FFmpeg, hợp cho CI và pipeline tự động."

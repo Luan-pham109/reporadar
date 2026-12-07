@@ -14,9 +14,14 @@ vertical: ["creative", "agency"]
 
 maturity: "rising"
 repoStats:
-  stars: 1073
-  forks: 124
-  note: "~325 ngày tuổi, ~3.3 sao/ngày"
+  stars: 1293
+  forks: 165
+  note: "~488 ngày tuổi, ~2.6 sao/ngày"
+  starsPerDay: 2.6
+  ageDays: 488
+  pushedAt: "2026-12-05T18:07:56Z"
+  archived: false
+  openIssues: 67
 standoutFeatures:
   - "Tích hợp nhiều engine TTS và voice conversion như RVC, Echo-TTS, Qwen3-TTS, CozyVoice 3, IndexTTS-2, ChatterBox, F5-TTS, Higgs Audio và VibeVoice."
   - "README nhấn mạnh subtitle workflow: transcribe SRT, rebuild subtitle từ transcript đã chỉnh và ước lượng timing từ plain text."
