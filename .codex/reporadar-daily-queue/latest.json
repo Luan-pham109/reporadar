@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:01:01.495Z",
+  "generatedAt": "2026-12-08T11:57:48.427Z",
   "args": {
     "days": 365,
     "limit": 60,
@@ -22,13 +22,13 @@
         "fullName": "OpenMontageInc/OpenMontage",
         "url": "https://github.com/OpenMontageInc/OpenMontage",
         "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-        "stars": 86032,
+        "stars": 86307,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 86032",
-          "⭐ 86032"
+          "⭐ 86307",
+          "⭐ 86307"
         ],
         "signalUrls": [],
         "points": 0,
@@ -45,14 +45,14 @@
         "github": {
           "fullName": "OpenMontageInc/OpenMontage",
           "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-          "stars": 86032,
-          "forks": 11786,
+          "stars": 86307,
+          "forks": 11817,
           "createdAt": "2026-03-29T15:23:22Z",
-          "ageDays": 253,
-          "starsPerDay": 340,
+          "ageDays": 254,
+          "starsPerDay": 339.8,
           "pushedAt": "2026-12-01T18:05:51Z",
           "archived": false,
-          "openIssues": 383,
+          "openIssues": 382,
           "topics": [
             "agent",
             "agentic-ai",
@@ -100,7 +100,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "86032 sao, 11786 fork, ~340 sao/ngày, 253 ngày tuổi"
+            "86307 sao, 11817 fork, ~339.8 sao/ngày, 254 ngày tuổi"
           ]
         }
       },
@@ -130,12 +130,12 @@
         "fullName": "coreyhaines31/marketingskills",
         "url": "https://github.com/coreyhaines31/marketingskills",
         "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-        "stars": 64871,
+        "stars": 65118,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 64871"
+          "⭐ 65118"
         ],
         "signalUrls": [],
         "points": 0,
@@ -152,14 +152,14 @@
         "github": {
           "fullName": "coreyhaines31/marketingskills",
           "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-          "stars": 64871,
-          "forks": 9621,
+          "stars": 65118,
+          "forks": 9670,
           "createdAt": "2026-01-15T19:45:23Z",
-          "ageDays": 326,
-          "starsPerDay": 199,
+          "ageDays": 327,
+          "starsPerDay": 199.1,
           "pushedAt": "2026-12-06T21:58:19Z",
           "archived": false,
-          "openIssues": 114,
+          "openIssues": 117,
           "topics": [
             "agent-skills",
             "ai-agents",
@@ -223,7 +223,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Đang được bàn ở HN/Reddit",
-            "64871 sao, 9621 fork, ~199 sao/ngày, 326 ngày tuổi"
+            "65118 sao, 9670 fork, ~199.1 sao/ngày, 327 ngày tuổi"
           ]
         }
       },
@@ -237,12 +237,12 @@
         "fullName": "hypit-ai/hypit",
         "url": "https://github.com/hypit-ai/hypit",
         "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-        "stars": 32652,
+        "stars": 32803,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 32652"
+          "⭐ 32803"
         ],
         "signalUrls": [],
         "points": 0,
@@ -259,12 +259,12 @@
         "github": {
           "fullName": "hypit-ai/hypit",
           "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-          "stars": 32652,
-          "forks": 3870,
+          "stars": 32803,
+          "forks": 3880,
           "createdAt": "2026-07-29T18:49:19Z",
-          "ageDays": 131,
-          "starsPerDay": 249.3,
-          "pushedAt": "2026-12-07T09:59:02Z",
+          "ageDays": 132,
+          "starsPerDay": 248.5,
+          "pushedAt": "2026-12-08T11:09:05Z",
           "archived": false,
           "openIssues": 129,
           "topics": [
@@ -315,7 +315,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "32652 sao, 3870 fork, ~249.3 sao/ngày, 131 ngày tuổi"
+            "32803 sao, 3880 fork, ~248.5 sao/ngày, 132 ngày tuổi"
           ]
         }
       },
@@ -345,13 +345,13 @@
         "fullName": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
         "url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
         "description": "GPT-Image-2 API and Prompts",
-        "stars": 17452,
+        "stars": 17457,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 17452",
-          "⭐ 17452"
+          "⭐ 17457",
+          "⭐ 17457"
         ],
         "signalUrls": [],
         "points": 0,
@@ -367,11 +367,11 @@
         "github": {
           "fullName": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
           "description": "GPT-Image-2 API and Prompts",
-          "stars": 17452,
-          "forks": 1757,
+          "stars": 17457,
+          "forks": 1755,
           "createdAt": "2026-04-18T11:22:14Z",
-          "ageDays": 233,
-          "starsPerDay": 74.9,
+          "ageDays": 234,
+          "starsPerDay": 74.6,
           "pushedAt": "2026-07-18T06:23:28Z",
           "archived": false,
           "openIssues": 4,
@@ -423,7 +423,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "17452 sao, 1757 fork, ~74.9 sao/ngày, 233 ngày tuổi"
+            "17457 sao, 1755 fork, ~74.6 sao/ngày, 234 ngày tuổi"
           ]
         }
       },
@@ -445,7 +445,7 @@
           "caption": ""
         }
       ],
-      "score": 1972.6
+      "score": 1972.85
     },
     {
       "candidate": {
@@ -453,12 +453,12 @@
         "fullName": "kaomei/stickman-video-director",
         "url": "https://github.com/kaomei/stickman-video-director",
         "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-        "stars": 10278,
+        "stars": 10506,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 10278"
+          "⭐ 10506"
         ],
         "signalUrls": [],
         "points": 0,
@@ -476,14 +476,14 @@
         "github": {
           "fullName": "kaomei/stickman-video-director",
           "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-          "stars": 10278,
-          "forks": 1744,
+          "stars": 10506,
+          "forks": 1770,
           "createdAt": "2026-08-03T07:44:33Z",
-          "ageDays": 126,
-          "starsPerDay": 81.6,
-          "pushedAt": "2026-12-07T07:15:27Z",
+          "ageDays": 127,
+          "starsPerDay": 82.7,
+          "pushedAt": "2026-12-08T02:22:25Z",
           "archived": false,
-          "openIssues": 2,
+          "openIssues": 1,
           "topics": [
             "agent-skills",
             "ai-animation-generator",
@@ -532,7 +532,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "10278 sao, 1744 fork, ~81.6 sao/ngày, 126 ngày tuổi"
+            "10506 sao, 1770 fork, ~82.7 sao/ngày, 127 ngày tuổi"
           ]
         }
       },
@@ -554,7 +554,7 @@
           "caption": ""
         }
       ],
-      "score": 1613.9
+      "score": 1625.3
     }
   ]
 }
