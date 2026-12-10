@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:00:06.364Z",
+  "generatedAt": "2026-12-10T15:30:59.895Z",
   "args": {
     "days": 365,
     "limit": 60,
@@ -22,13 +22,13 @@
         "fullName": "OpenMontageInc/OpenMontage",
         "url": "https://github.com/OpenMontageInc/OpenMontage",
         "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-        "stars": 86549,
+        "stars": 86817,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 86549",
-          "⭐ 86549"
+          "⭐ 86817",
+          "⭐ 86817"
         ],
         "signalUrls": [],
         "points": 0,
@@ -45,14 +45,14 @@
         "github": {
           "fullName": "OpenMontageInc/OpenMontage",
           "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-          "stars": 86549,
-          "forks": 11854,
+          "stars": 86817,
+          "forks": 11891,
           "createdAt": "2026-03-29T15:23:22Z",
-          "ageDays": 255,
-          "starsPerDay": 339.4,
-          "pushedAt": "2026-12-08T17:21:30Z",
+          "ageDays": 256,
+          "starsPerDay": 339.1,
+          "pushedAt": "2026-12-09T19:13:57Z",
           "archived": false,
-          "openIssues": 382,
+          "openIssues": 384,
           "topics": [
             "agent",
             "agentic-ai",
@@ -100,7 +100,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "86549 sao, 11854 fork, ~339.4 sao/ngày, 255 ngày tuổi"
+            "86817 sao, 11891 fork, ~339.1 sao/ngày, 256 ngày tuổi"
           ]
         }
       },
@@ -130,12 +130,12 @@
         "fullName": "coreyhaines31/marketingskills",
         "url": "https://github.com/coreyhaines31/marketingskills",
         "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-        "stars": 65338,
+        "stars": 65582,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 65338"
+          "⭐ 65582"
         ],
         "signalUrls": [],
         "points": 0,
@@ -152,14 +152,14 @@
         "github": {
           "fullName": "coreyhaines31/marketingskills",
           "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-          "stars": 65338,
-          "forks": 9711,
+          "stars": 65582,
+          "forks": 9750,
           "createdAt": "2026-01-15T19:45:23Z",
-          "ageDays": 328,
-          "starsPerDay": 199.2,
-          "pushedAt": "2026-12-09T07:50:41Z",
+          "ageDays": 329,
+          "starsPerDay": 199.3,
+          "pushedAt": "2026-12-09T23:43:30Z",
           "archived": false,
-          "openIssues": 103,
+          "openIssues": 110,
           "topics": [
             "agent-skills",
             "ai-agents",
@@ -223,7 +223,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Đang được bàn ở HN/Reddit",
-            "65338 sao, 9711 fork, ~199.2 sao/ngày, 328 ngày tuổi"
+            "65582 sao, 9750 fork, ~199.3 sao/ngày, 329 ngày tuổi"
           ]
         }
       },
@@ -237,12 +237,12 @@
         "fullName": "hypit-ai/hypit",
         "url": "https://github.com/hypit-ai/hypit",
         "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-        "stars": 32927,
+        "stars": 33100,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 32927"
+          "⭐ 33100"
         ],
         "signalUrls": [],
         "points": 0,
@@ -259,14 +259,14 @@
         "github": {
           "fullName": "hypit-ai/hypit",
           "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-          "stars": 32927,
-          "forks": 3891,
+          "stars": 33100,
+          "forks": 3911,
           "createdAt": "2026-07-29T18:49:19Z",
-          "ageDays": 133,
-          "starsPerDay": 247.6,
-          "pushedAt": "2026-12-09T11:15:13Z",
+          "ageDays": 134,
+          "starsPerDay": 247,
+          "pushedAt": "2026-12-10T14:46:46Z",
           "archived": false,
-          "openIssues": 129,
+          "openIssues": 131,
           "topics": [
             "agentic-ai",
             "ai",
@@ -315,7 +315,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "32927 sao, 3891 fork, ~247.6 sao/ngày, 133 ngày tuổi"
+            "33100 sao, 3911 fork, ~247 sao/ngày, 134 ngày tuổi"
           ]
         }
       },
@@ -345,13 +345,13 @@
         "fullName": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
         "url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
         "description": "GPT-Image-2 API and Prompts",
-        "stars": 17460,
+        "stars": 17463,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 17460",
-          "⭐ 17460"
+          "⭐ 17463",
+          "⭐ 17463"
         ],
         "signalUrls": [],
         "points": 0,
@@ -367,11 +367,11 @@
         "github": {
           "fullName": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
           "description": "GPT-Image-2 API and Prompts",
-          "stars": 17460,
+          "stars": 17463,
           "forks": 1754,
           "createdAt": "2026-04-18T11:22:14Z",
-          "ageDays": 235,
-          "starsPerDay": 74.3,
+          "ageDays": 236,
+          "starsPerDay": 74,
           "pushedAt": "2026-07-18T06:23:28Z",
           "archived": false,
           "openIssues": 4,
@@ -423,7 +423,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "17460 sao, 1754 fork, ~74.3 sao/ngày, 235 ngày tuổi"
+            "17463 sao, 1754 fork, ~74 sao/ngày, 236 ngày tuổi"
           ]
         }
       },
@@ -445,7 +445,7 @@
           "caption": ""
         }
       ],
-      "score": 1973
+      "score": 1973.15
     },
     {
       "candidate": {
@@ -453,12 +453,12 @@
         "fullName": "kaomei/stickman-video-director",
         "url": "https://github.com/kaomei/stickman-video-director",
         "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-        "stars": 10785,
+        "stars": 11064,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 10785"
+          "⭐ 11064"
         ],
         "signalUrls": [],
         "points": 0,
@@ -476,12 +476,12 @@
         "github": {
           "fullName": "kaomei/stickman-video-director",
           "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-          "stars": 10787,
-          "forks": 1805,
+          "stars": 11064,
+          "forks": 1840,
           "createdAt": "2026-08-03T07:44:33Z",
-          "ageDays": 128,
-          "starsPerDay": 84.3,
-          "pushedAt": "2026-12-09T04:52:20Z",
+          "ageDays": 129,
+          "starsPerDay": 85.8,
+          "pushedAt": "2026-12-10T07:53:02Z",
           "archived": false,
           "openIssues": 0,
           "topics": [
@@ -507,7 +507,7 @@
             "youtube-shorts"
           ],
           "homepage": "https://telegram.me/stickmanskill",
-          "language": "JavaScript",
+          "language": "Python",
           "suggestedHealthScore": 23
         },
         "hackerNews": [],
@@ -532,11 +532,11 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "10787 sao, 1805 fork, ~84.3 sao/ngày, 128 ngày tuổi"
+            "11064 sao, 1840 fork, ~85.8 sao/ngày, 129 ngày tuổi"
           ]
         }
       },
-      "readmeExcerpt": "<div align=\"center\">\n\n[**🇺🇸 EN**](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)\n\n# 🎬 Stickman Video Director\n\n**Scale your faceless channel with automated stickman animations.**\n\n[![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)\n![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)\n\n**Send your AI agent one message — get back a finished stickman video.**<br>\nScript, voiceover, captions & sound · 18 battle-tested styles · For Claude Code, Codex & more\n\n💬 One message → ✅ Approve script & preview → 🎬 Finished video\n\n**No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**\n\n[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)\n\n⭐ *Star the project to catch the next style drop and feature unlocks.*\n\n</div>\n\n<table width=\"100%\">\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A1-</b><strong>Classic Black & White</strong><br>\n<a href=\"#a1\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif\" alt=\"Classic black-and-white stickman animation: white lines on black for dynamic explainers\" width=\"90%\"></a>\n</td>\n<td width=\"50%\" align=\"center\">\n<b>B1-</b><strong>Minimal Line Art</strong><br>\n<a href=\"#b1\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif\" alt=\"Minimal hand-drawn stickman video: expressive characters, key text, and subtle animation\" width=\"90%\"></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A2-</b><strong>Modern Pop</strong><br>\n<a href=\"#a2\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif\" alt=\"Modern pop stickman animation: red-beanie character with tech lighting\" width=\"90%\"></a>\n</td>\n<td width=\"50%\" align=\"center\">\n<b>B2-</b><strong>Colorful Hand-Drawn</strong><br>\n<a href=\"#b2\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif\" alt=\"Colorful hand-drawn stickman video: a quiet bedroom and a thought drifting along a river\" width=\"90%\"></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A3-</b><strong>Prehistoric Cave</strong><br>\n<a href=\"#a3\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif\" alt=\"Prehistoric cave stickman animation: short cave stories with a twist\" width=\"90%\"></a>\n</td>\n<!-- b3:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B3-</b><strong>Retro TV</strong><br>\n<a href=\"#b3\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif\" alt=\"retro TV-style fictional 3 AM television mystery with rounded white characters\" width=\"90%\"></a>\n</td>\n<!-- b3:hero:end -->\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A4-</b><strong>Cozy Storytelling</strong><br>\n<a href=\"#a4\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif\" alt=\"Cozy stickman storytelling: colorful everyday scenes and relatable moments\" width=\"90%\"></a>\n</td>\n<td width=\"50%\" align=\"center\">\n<b>B4-</b><strong>Survival Thriller</strong><br>\n<a href=\"#b4\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif\" alt=\"B4 · Survival Thriller\" width=\"90%\"></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A5-</b><strong>Historical Cartoon</strong><br>\n<a href=\"#style-5\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif\" alt=\"Historical stickman cartoon: a samurai story in Edo Japan\" width=\"90%\"></a>\n</td>\n<!-- b5:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B5-</b><strong>Avatar Explainer</strong><br>\n<a href=\"#b5\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif\" alt=\"B5 explainer about asking for help, with a distinctive presenter and expressive stickmen\" width=\"90%\"></a>\n</td>\n<!-- b5:hero:end -->\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A6-</b><strong>Amber Noir</strong><br>\n<a href=\"#a6\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif\" alt=\"Amber Noir stickman animation: an orange-hoodie character in a warm-lit city with deep shadows\" width=\"90%\"></a>\n</td>\n<!-- b6:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B6-</b><strong>Meme Story Animation</strong><br>\n<a href=\"#b6\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif\" alt=\"B6 · Meme Story Animation\" width=\"90%\"></a>\n</td>\n<!-- b6:hero:end -->\n</tr>\n<tr>\n<!-- a7:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>A7-</b><strong>Rubber Hose Animation</strong><br>\n<a href=\"#a7\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif\" alt=\"A7 · Rubber Hose Animation\" width=\"90%\"></a>\n</td>\n<!-- a7:hero:end -->\n<!-- b7:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B7-</b><strong>Pixel Theater</strong><br>\n<a href=\"#b7\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif\" alt=\"B7 · Pixel Theater\" width=\"90%\"></a>\n</td>\n<!-- b7:hero:end -->\n</tr>\n<tr>\n<!-- a8:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>A8-</b><strong>Studio Ghibli</strong><br>\n<a href=\"#a8\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif\" alt=\"A8 · Studio Ghibli\" width=\"90%\"></a>\n</td>\n<!-- a8:hero:end -->\n<!-- b8:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B8-</b><strong>Greek Mythology</strong><br>\n<a href=\"#b8\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif\" alt=\"B8 · Greek Mythology\" width=\"90%\"></a>\n</td>\n<!-- b8:hero:end -->\n</tr>\n<tr>\n<!-- a9:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>A9-</b><strong>Voxel Sandbox</strong><br>\n<a href=\"#a9\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif\" alt=\"A9 · Voxel Sandbox\" width=\"90%\"></a>\n</td>\n<!-- a9:hero:end -->\n<!-- b9:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B9-</b><strong>Whiteboard Animation</strong><br>\n<a href=\"#b9\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif\" alt=\"B9 · Whiteboard Animation\" width=\"90%\"></a>\n</td>\n<!-- b9:hero:end -->\n</tr>\n</table>\n\n<a id=\"creation-modes\"></a>\n\n## 🎬 Two video creation modes: Model Engine vs Code Engine\n\n**One stickman director, two ways to create your visuals**: A uses video models to generate continuous shots; B uses code to animate layered assets. With the right tools, an AI agent can take either approach through to a finished video, following the selected style’s specifications.\n\n<table>\n<thead>\n<tr>\n<th align=\"center\" valign=\"middle\"></th>\n<th align=\"center\" valign=\"middle\"><div align=\"center\">A · Model Engine</div></th>\n<th align=\"center\" valign=\"middle\"><div align=\"center\">B · Code Engine</div></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Concept</strong></td>\n<td align=\"left\" valign=\"middle\">Feeds prompts and storyboards into video generation models to render fluid video clips directly.</td>\n<td align=\"left\" valign=\"middle\">Generates layered visual assets, then writes and executes code to animate, compose, and render locally.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Features</strong></td>\n<td align=\"left\" valign=\"middle\">Fluid natural motion and cinematic lighting; vivid visuals with rich cinematic dynamics.</td>\n<td align=\"left\" valign=\"middle\">Stable character consistency with reusable assets; precise timeline pacing, layout control, and easy local fine-tuning.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Best for</strong></td>\n<td align=\"left\" valign=\"middle\">Creators with access to video generation resources (e.g., Google Flow, affordable APIs, or self-hosted local models), focusing on visually striking short-form content.</td>\n<td align=\"left\" valign=\"middle\">Users with active Codex or Claude Code subscriptions looking to put surplus coding quota to work—without paying extra for expensive video model credits.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Workflow</strong></td>\n<td align=\"left\" valign=\"middle\">Confirm script and style to get scene prompts for manual generation; or let your agent operate a built-in browser to generate clips, stitch scenes, and handle captions &amp; audio.</td>\n<td align=\"left\" valign=\"middle\">Confirm the video script and a 20s sample for the chosen style, then let your agent automatically handle all asset preparation, code authoring, animation execution, captions, audio, and local rendering.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Output</strong></td>\n<td align=\"left\" valign=\"middle\">Storyboard script + scene prompts + (full video file)</td>\n<td align=\"left\" valign=\"middle\">Layered asset library (characters/scenes/props) + full video file</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Cost</strong></td>\n<td align=\"left\" valign=\"middle\">Consumes video model generation credits/points; longer videos scale significantly in cost and re-roll overhead.</td>\n<td align=\"left\" valign=\"middle\">Zero video model credits needed; renders locally using your existing agent quota and basic image/TTS tools.</td>\n</tr>\n</tbody>\n</table>\n\nStart with an idea, an article, a web link, or a complete script. Both modes support short videos and longer content. Choose `16:9` landscape or `9:16` portrait for your publishing platform, and configure captions, voiceover, background music, and sound effects to suit your needs and the selected style.\n\nStill deciding on a style? Below, you’ll find detailed descriptions, suggested topics, and more sample videos for each style.\n\n<!-- project-sponsor:start -->\n<a id=\"project-sponsor\"></a>\n\n#### API Partners · [Support this project ↗](https://telegram.me/CrazyKaomei)\n\n<table>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-deeptime\"></a><a href=\"https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png\" alt=\"DeepTime logo\" width=\"64\"><br><strong>DeepTime</strong></a></td>\n<td><p>DeepTime offers pay-as-you-go API access to leading Chinese AI models—generate animated and stick-figure clips with Seedance (from $0.028/s at 480p) or MiniMax H3, plus DeepSeek, GLM, Kimi, and Qwen.</p><p>Limited-time offer: 1:1 matching credits on eligible top-ups — <a href=\"https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1\">get up to $15 in bonus API credits</a>.</p></td>\n</tr>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-apimart\"></a><a href=\"https://go.apimart.ai/tw-stickman-video-director\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png\" alt=\"APIMart project sponsor\" width=\"110\"></a></td>\n<td><p>Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image and video generation. GPT-Image-2 starts at $0.0085 per image, or 115+ images per dollar. Nano Banana 2 starts at $0.012 per image, or 80+ images per dollar, with fast generation and long-term stability.</p><p>One async API covers both image and video: submit a task, get an ID, and fetch results via callback. Batch tens of thousands of images without timeouts, and switch models without changing code. Pay as you go, with no monthly fee — sign up through this <a href=\"https://go.apimart.ai/tw-stickman-video-director\">registration link</a> to get started.</p></td>\n</tr>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-sjolt\"></a><a href=\"https://sjolt.ai/\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png\" alt=\"Official SJolt logo\" width=\"64\"><br><strong>SJolt</strong></a></td>\n<td><p>SJolt brings image, video, and audio generation models together through one API. Compare output quality and cost in the playground, then bring the same request flow into your project—from experimentation to integration, without switching tools.</p><p>Track asynchronous tasks and pay by usage, with one balance across supported models. <a href=\"https://sjolt.ai/\">Explore SJolt</a> to browse models and try the playground.</p></td>\n</tr>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-renoise\"></a><a href=\"https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png\" alt=\"Renoise\" width=\"64\"><br><strong>Renoise</strong></a></td>\n<td><p>Renoise AI is an all-in-one AI video and image creation platform for marketers, advertisers, and content creators. Tell the Agent what you need in plain language—it writes prompts, breaks your idea into shots, and generates videos in batches, keeping the same character or product consistent across shots.</p><p>Create directly on the web or in the iOS and Android apps, or connect Renoise to Claude or ChatGPT (Codex) via MCP. Generate assets, edit, and polish your video right in the conversation—no editing software required—and get a finished video ready to publish. <a href=\"https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom\">Visit Renoise</a> to explore its models and creative tools.</p></td>\n</tr>\n</table>\n\n<!-- project-sponsor:end -->\n\n<a id=\"quick-start\"></a>\n\n## 🧭 Get started\n\n<strong>For results as close as possible to the sample videos, we recommend AI tools with strong coding capabilities, such as Codex or Claude Code.</strong>\n\nYou can also use this skill with other agents that can read and write files and run commands. Results may vary with the model’s capabilities, tool setup, and execution approach.\n\n### Step 1: Install the skill\n\nOn first use, your agent will check the required setup and help you install or configure anything missing. Send the following to your AI agent:\n\n```text\nHelp me install this skill:\nhttps://github.com/kaomei/stickman-video-director\n\nAfter installation, read SKILL.md and tell me you’re ready.\n```\n\nIf you prefer the terminal or the installation times out, you can ",
+      "readmeExcerpt": "<div align=\"center\">\n\n[**🇺🇸 EN**](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)\n\n# 🎬 Stickman Video Director\n\n**Scale your faceless channel with automated stickman animations.**\n\n[![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)\n![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)\n\n**Send your AI agent one message — get back a finished stickman video.**<br>\nScript, voiceover, captions & sound · 20 battle-tested styles · For Claude Code, Codex & more\n\n💬 One message → ✅ Approve script & preview → 🎬 Finished video\n\n**No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**\n\n[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)\n\n⭐ *Star the project to catch the next style drop and feature unlocks.*\n\n</div>\n\n<table width=\"100%\">\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A1-</b><strong>Classic Black & White</strong><br>\n<a href=\"#a1\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif\" alt=\"Classic black-and-white stickman animation: white lines on black for dynamic explainers\" width=\"90%\"></a>\n</td>\n<td width=\"50%\" align=\"center\">\n<b>B1-</b><strong>Minimal Line Art</strong><br>\n<a href=\"#b1\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif\" alt=\"Minimal hand-drawn stickman video: expressive characters, key text, and subtle animation\" width=\"90%\"></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A2-</b><strong>Modern Pop</strong><br>\n<a href=\"#a2\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif\" alt=\"Modern pop stickman animation: red-beanie character with tech lighting\" width=\"90%\"></a>\n</td>\n<td width=\"50%\" align=\"center\">\n<b>B2-</b><strong>Colorful Hand-Drawn</strong><br>\n<a href=\"#b2\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif\" alt=\"Colorful hand-drawn stickman video: a quiet bedroom and a thought drifting along a river\" width=\"90%\"></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A3-</b><strong>Prehistoric Cave</strong><br>\n<a href=\"#a3\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif\" alt=\"Prehistoric cave stickman animation: short cave stories with a twist\" width=\"90%\"></a>\n</td>\n<!-- b3:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B3-</b><strong>Retro TV</strong><br>\n<a href=\"#b3\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif\" alt=\"retro TV-style fictional 3 AM television mystery with rounded white characters\" width=\"90%\"></a>\n</td>\n<!-- b3:hero:end -->\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A4-</b><strong>Cozy Storytelling</strong><br>\n<a href=\"#a4\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif\" alt=\"Cozy stickman storytelling: colorful everyday scenes and relatable moments\" width=\"90%\"></a>\n</td>\n<td width=\"50%\" align=\"center\">\n<b>B4-</b><strong>Survival Thriller</strong><br>\n<a href=\"#b4\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif\" alt=\"B4 · Survival Thriller\" width=\"90%\"></a>\n</td>\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A5-</b><strong>Historical Cartoon</strong><br>\n<a href=\"#style-5\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif\" alt=\"Historical stickman cartoon: a samurai story in Edo Japan\" width=\"90%\"></a>\n</td>\n<!-- b5:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B5-</b><strong>Avatar Explainer</strong><br>\n<a href=\"#b5\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif\" alt=\"B5 explainer about asking for help, with a distinctive presenter and expressive stickmen\" width=\"90%\"></a>\n</td>\n<!-- b5:hero:end -->\n</tr>\n<tr>\n<td width=\"50%\" align=\"center\">\n<b>A6-</b><strong>Amber Noir</strong><br>\n<a href=\"#a6\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif\" alt=\"Amber Noir stickman animation: an orange-hoodie character in a warm-lit city with deep shadows\" width=\"90%\"></a>\n</td>\n<!-- b6:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B6-</b><strong>Meme Story Animation</strong><br>\n<a href=\"#b6\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif\" alt=\"B6 · Meme Story Animation\" width=\"90%\"></a>\n</td>\n<!-- b6:hero:end -->\n</tr>\n<tr>\n<!-- a7:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>A7-</b><strong>Rubber Hose Animation</strong><br>\n<a href=\"#a7\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif\" alt=\"A7 · Rubber Hose Animation\" width=\"90%\"></a>\n</td>\n<!-- a7:hero:end -->\n<!-- b7:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B7-</b><strong>Pixel Theater</strong><br>\n<a href=\"#b7\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif\" alt=\"B7 · Pixel Theater\" width=\"90%\"></a>\n</td>\n<!-- b7:hero:end -->\n</tr>\n<tr>\n<!-- a8:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>A8-</b><strong>Studio Ghibli</strong><br>\n<a href=\"#a8\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif\" alt=\"A8 · Studio Ghibli\" width=\"90%\"></a>\n</td>\n<!-- a8:hero:end -->\n<!-- b8:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B8-</b><strong>Greek Mythology</strong><br>\n<a href=\"#b8\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif\" alt=\"B8 · Greek Mythology\" width=\"90%\"></a>\n</td>\n<!-- b8:hero:end -->\n</tr>\n<tr>\n<!-- a9:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>A9-</b><strong>Voxel Sandbox</strong><br>\n<a href=\"#a9\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif\" alt=\"A9 · Voxel Sandbox\" width=\"90%\"></a>\n</td>\n<!-- a9:hero:end -->\n<!-- b9:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B9-</b><strong>Whiteboard Animation</strong><br>\n<a href=\"#b9\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif\" alt=\"B9 · Whiteboard Animation\" width=\"90%\"></a>\n</td>\n<!-- b9:hero:end -->\n</tr>\n<tr>\n<!-- a10:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>A10-</b><strong>Paper Stop Motion</strong><br>\n<a href=\"#a10\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif\" alt=\"A10 · Paper Stop Motion\" width=\"90%\"></a>\n</td>\n<!-- a10:hero:end -->\n<!-- b10:hero:start -->\n<td width=\"50%\" align=\"center\">\n<b>B10-</b><strong>Slice of Life</strong><br>\n<a href=\"#b10\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif\" alt=\"B10 · Slice of Life\" width=\"90%\"></a>\n</td>\n<!-- b10:hero:end -->\n</tr>\n</table>\n\n<a id=\"creation-modes\"></a>\n\n## 🎬 Two video creation modes: Model Engine vs Code Engine\n\n**One stickman director, two ways to create your visuals**: A uses video models to generate continuous shots; B uses code to animate layered assets. With the right tools, an AI agent can take either approach through to a finished video, following the selected style’s specifications.\n\n<table>\n<thead>\n<tr>\n<th align=\"center\" valign=\"middle\"></th>\n<th align=\"center\" valign=\"middle\"><div align=\"center\">A · Model Engine</div></th>\n<th align=\"center\" valign=\"middle\"><div align=\"center\">B · Code Engine</div></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Concept</strong></td>\n<td align=\"left\" valign=\"middle\">Feeds prompts and storyboards into video generation models to render fluid video clips directly.</td>\n<td align=\"left\" valign=\"middle\">Generates layered visual assets, then writes and executes code to animate, compose, and render locally.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Features</strong></td>\n<td align=\"left\" valign=\"middle\">Fluid natural motion and cinematic lighting; vivid visuals with rich cinematic dynamics.</td>\n<td align=\"left\" valign=\"middle\">Stable character consistency with reusable assets; precise timeline pacing, layout control, and easy local fine-tuning.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Best for</strong></td>\n<td align=\"left\" valign=\"middle\">Creators with access to video generation resources (e.g., Google Flow, affordable APIs, or self-hosted local models), focusing on visually striking short-form content.</td>\n<td align=\"left\" valign=\"middle\">Users with active Codex or Claude Code subscriptions looking to put surplus coding quota to work—without paying extra for expensive video model credits.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Workflow</strong></td>\n<td align=\"left\" valign=\"middle\">Confirm script and style to get scene prompts for manual generation; or let your agent operate a built-in browser to generate clips, stitch scenes, and handle captions &amp; audio.</td>\n<td align=\"left\" valign=\"middle\">Confirm the video script and a 20s sample for the chosen style, then let your agent automatically handle all asset preparation, code authoring, animation execution, captions, audio, and local rendering.</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Output</strong></td>\n<td align=\"left\" valign=\"middle\">Storyboard script + scene prompts + (full video file)</td>\n<td align=\"left\" valign=\"middle\">Layered asset library (characters/scenes/props) + full video file</td>\n</tr>\n<tr>\n<td align=\"center\" valign=\"middle\"><strong>Cost</strong></td>\n<td align=\"left\" valign=\"middle\">Consumes video model generation credits/points; longer videos scale significantly in cost and re-roll overhead.</td>\n<td align=\"left\" valign=\"middle\">Zero video model credits needed; renders locally using your existing agent quota and basic image/TTS tools.</td>\n</tr>\n</tbody>\n</table>\n\nStart with an idea, an article, a web link, or a complete script. Both modes support short videos and longer content. Choose `16:9` landscape or `9:16` portrait for your publishing platform, and configure captions, voiceover, background music, and sound effects to suit your needs and the selected style.\n\nStill deciding on a style? Below, you’ll find detailed descriptions, suggested topics, and more sample videos for each style.\n\n<!-- project-sponsor:start -->\n<a id=\"project-sponsor\"></a>\n\n#### API Partners · [Support this project ↗](https://telegram.me/CrazyKaomei)\n\n<table>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-deeptime\"></a><a href=\"https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png\" alt=\"DeepTime logo\" width=\"64\"><br><strong>DeepTime</strong></a></td>\n<td><p>DeepTime offers pay-as-you-go API access to leading Chinese AI models—generate animated and stick-figure clips with Seedance (from $0.028/s at 480p) or MiniMax H3, plus DeepSeek, GLM, Kimi, and Qwen.</p><p>Limited-time offer: 1:1 matching credits on eligible top-ups — <a href=\"https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1\">get up to $15 in bonus API credits</a>.</p></td>\n</tr>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-apimart\"></a><a href=\"https://go.apimart.ai/tw-stickman-video-director\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png\" alt=\"APIMart project sponsor\" width=\"110\"></a></td>\n<td><p>Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image and video generation. GPT-Image-2 starts at $0.0085 per image, or 115+ images per dollar. Nano Banana 2 starts at $0.012 per image, or 80+ images per dollar, with fast generation and long-term stability.</p><p>One async API covers both image and video: submit a task, get an ID, and fetch results via callback. Batch tens of thousands of images without timeouts, and switch models without changing code. Pay as you go, with no monthly fee — sign up through this <a href=\"https://go.apimart.ai/tw-stickman-video-director\">registration link</a> to get started.</p></td>\n</tr>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-sjolt\"></a><a href=\"https://sjolt.ai/\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png\" alt=\"Official SJolt logo\" width=\"64\"><br><strong>SJolt</strong></a></td>\n<td><p>SJolt brings image, video, and audio generation models together through one API. Compare output quality and cost in the playground, then bring the same request flow into your project—from experimentation to integration, without switching tools.</p><p>Track asynchronous tasks and pay by usage, with one balance across supported models. <a href=\"https://sjolt.ai/\">Explore SJolt</a> to browse models and try the playground.</p></td>\n</tr>\n<tr>\n<td width=\"140\" align=\"center\" valign=\"middle\"><a id=\"sponsor-renoise\"></a><a href=\"https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom\"><img src=\"https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png\" alt=\"Renoise\" width=\"64\"><br><strong>Renoise</strong></a></td>\n<td><p>Renoise AI is an all-in-one AI video and image creation platform for marketers, advertisers, and content creators. Tell the Agent what you need in plain language—it writes prompts, breaks your idea into shots, and generates videos in batches, keeping the same character or product consistent across shots.</p><p>Create directly on the web or in the iOS and Android apps, or connect Renoise to Claude or ChatGPT (Codex) via MCP. Generate assets, edit, and polish your video right in the conversation—no editing software required—and get a finished video ready to publish. <a href=\"https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom\">Visit Renoise</a> to explore its models and creative tools.</p></td>\n</tr>\n</table>\n\n<!-- project-sponsor:end -->\n\n<a id=\"quick-start\"></a>\n\n## 🧭 Get started\n\n<strong>Fo",
       "media": [
         {
           "type": "image",
@@ -554,7 +554,7 @@
           "caption": ""
         }
       ],
-      "score": 1639.25
+      "score": 1653.2
     }
   ]
 }
