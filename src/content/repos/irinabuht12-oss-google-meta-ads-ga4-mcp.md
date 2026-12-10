@@ -11,9 +11,14 @@ vertical: ["agency", "ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 1028
-  forks: 46
-  note: "~83 ngày tuổi, ~12.4 sao/ngày"
+  stars: 9019
+  forks: 374
+  note: "~245 ngày tuổi, ~36.8 sao/ngày"
+  starsPerDay: 36.8
+  ageDays: 245
+  pushedAt: "2026-10-27T08:57:57Z"
+  archived: false
+  openIssues: 4
 standoutFeatures:
   - "Gom Google Ads, Meta Ads và Google Analytics 4 vào một MCP server thay vì cài riêng từng connector."
   - "README nói có hơn 250 công cụ cho quản lý chiến dịch, keyword, ngân sách, audience, creative, báo cáo và GA4."

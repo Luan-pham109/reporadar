@@ -17,14 +17,14 @@ vertical: ["agency"]
 
 maturity: "established"
 repoStats:
-  stars: 53477
-  forks: 4802
-  note: "~3,6 năm tuổi, ~40 sao/ngày"
-  starsPerDay: 40.6
-  ageDays: 1318
-  pushedAt: "2026-06-29"
+  stars: 63845
+  forks: 6641
+  note: "~1479 ngày tuổi, ~43.2 sao/ngày"
+  starsPerDay: 43.2
+  ageDays: 1479
+  pushedAt: "2026-12-03T21:08:16Z"
   archived: false
-  openIssues: 951
+  openIssues: 1229
 
 scoreBreakdown:
   useCaseFit: 18

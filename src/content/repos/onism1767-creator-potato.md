@@ -8,12 +8,12 @@ vertical: ["seo"]
 
 maturity: "rising"
 repoStats:
-  stars: 168
-  forks: 0
-  note: "~58 ngày tuổi, ~2.9 sao/ngày"
-  starsPerDay: 2.9
-  ageDays: 58
-  pushedAt: 2026-06-22T17:29:01Z
+  stars: 164
+  forks: 7
+  note: "~168 ngày tuổi, ~1 sao/ngày"
+  starsPerDay: 1
+  ageDays: 168
+  pushedAt: "2026-11-24T06:45:35Z"
   archived: false
   openIssues: 0
 standoutFeatures:

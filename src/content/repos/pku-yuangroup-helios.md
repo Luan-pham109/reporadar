@@ -14,9 +14,14 @@ vertical: ["creative"]
 
 maturity: "pre-viral"
 repoStats:
-  stars: 1937
-  forks: 152
-  note: "~118 ngày tuổi, ~16.4 sao/ngày"
+  stars: 2295
+  forks: 207
+  note: "~280 ngày tuổi, ~8.2 sao/ngày"
+  starsPerDay: 8.2
+  ageDays: 280
+  pushedAt: "2026-11-01T09:00:35Z"
+  archived: false
+  openIssues: 55
 standoutFeatures:
   - "README mô tả Helios là model 14B tạo video dài, đạt khoảng 19.5 FPS trên một GPU H100 và khoảng 10 FPS trên một Ascend NPU."
   - "Hỗ trợ text-to-video, image-to-video, video-to-video và chế độ interactive, với các checkpoint Base, Mid và Distilled."

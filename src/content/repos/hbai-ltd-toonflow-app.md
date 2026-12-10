@@ -11,9 +11,14 @@ vertical: ["creative", "agency"]
 
 maturity: "established"
 repoStats:
-  stars: 10554
-  forks: 1952
-  note: "~148 ngày tuổi, ~71.3 sao/ngày"
+  stars: 23855
+  forks: 4384
+  note: "~312 ngày tuổi, ~76.5 sao/ngày"
+  starsPerDay: 76.5
+  ageDays: 312
+  pushedAt: "2026-11-27T15:31:55Z"
+  archived: false
+  openIssues: 2
 standoutFeatures:
   - "Nhắm vào quy trình biến truyện/kịch bản thành hoạt hình ngắn, không chỉ text-to-video đơn lẻ."
   - "Có AI scriptwriting, storyboarding, character generation và video generation."

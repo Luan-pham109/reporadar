@@ -11,9 +11,14 @@ vertical: ["agency", "ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 6518
-  forks: 966
-  note: "~135 ngày tuổi, ~48.3 sao/ngày"
+  stars: 11602
+  forks: 1664
+  note: "~299 ngày tuổi, ~38.8 sao/ngày"
+  starsPerDay: 38.8
+  ageDays: 299
+  pushedAt: "2026-12-02T00:01:44Z"
+  archived: false
+  openIssues: 5
 standoutFeatures:
   - "Audit hơn 250 đầu việc trên nhiều nền tảng quảng cáo thay vì chỉ soi mỗi Google Ads."
   - "Chấm điểm theo thang có trọng số và trả ra action plan ưu tiên, hợp với cách agency báo cáo cho khách."

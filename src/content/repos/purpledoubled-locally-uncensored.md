@@ -8,9 +8,14 @@ vertical: ["creative"]
 
 maturity: "pre-viral"
 repoStats:
-  stars: 824
-  forks: 118
-  note: "~95 ngày tuổi, ~8.7 sao/ngày; có tín hiệu đang được bàn ở HN/Reddit"
+  stars: 5173
+  forks: 834
+  note: "~258 ngày tuổi, ~20.1 sao/ngày"
+  starsPerDay: 20.1
+  ageDays: 258
+  pushedAt: "2026-12-07T04:56:44Z"
+  archived: false
+  openIssues: 43
 standoutFeatures:
   - "App desktop gom chat, agent mode, tạo ảnh và tạo video trong một giao diện."
   - "README nhấn mạnh chạy local, không thu dữ liệu, không cần API key nếu dùng backend local."

@@ -8,9 +8,14 @@ vertical: ["agency", "ecom", "seo"]
 
 maturity: "pre-viral"
 repoStats:
-  stars: 9851
-  forks: 1414
-  note: "~139 ngày tuổi, ~70.9 sao/ngày"
+  stars: 34997
+  forks: 4450
+  note: "~303 ngày tuổi, ~115.5 sao/ngày"
+  starsPerDay: 115.5
+  ageDays: 303
+  pushedAt: "2026-12-01T02:24:56Z"
+  archived: false
+  openIssues: 62
 standoutFeatures:
   - "Bao phủ nhiều mảng SEO trong một skill: technical, content quality, schema, GEO/AEO, local, ecommerce và international SEO."
   - "Dùng nhiều sub-agent chuyên biệt để chạy audit song song và trả về action plan ưu tiên."

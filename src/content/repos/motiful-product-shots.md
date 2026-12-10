@@ -8,14 +8,14 @@ vertical: ["ecom", "creative", "agency"]
 
 maturity: "rising"
 repoStats:
-  stars: 35
-  forks: 6
-  note: "~85 ngày tuổi, ~0.4 sao/ngày. Push gần nhất 08/06/2026 (đã ~2.5 tháng không cập nhật), trạng thái tự nhận 'alpha'."
-  starsPerDay: 0.4
-  ageDays: 85
-  pushedAt: "2026-06-08"
+  stars: 186
+  forks: 27
+  note: "~185 ngày tuổi, ~1 sao/ngày"
+  starsPerDay: 1
+  ageDays: 185
+  pushedAt: "2026-06-08T05:41:43Z"
   archived: false
-  openIssues: 0
+  openIssues: 1
 standoutFeatures:
   - "7 skill chia theo việc: main-image (chuẩn 9 quy tắc ảnh chính Amazon), detail-page (A+ content), multi-angle (bộ ảnh model nhiều góc, khoá 14 'identity anchor'), ad-creative (native theo nền tảng), social-post, image-gen engine và một intent router."
   - "Encode sẵn quy tắc ảnh chính Amazon (nền trắng, lấp ≥85% khung, không chữ/logo) vào prompt — quyết định compliance TRƯỚC khi render, không vá sau."
