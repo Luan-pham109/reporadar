@@ -11,9 +11,14 @@ vertical: ["creative", "agency"]
 
 maturity: "pre-viral"
 repoStats:
-  stars: 2271
-  forks: 351
-  note: "~138 ngày tuổi, ~16.5 sao/ngày"
+  stars: 8278
+  forks: 1173
+  note: "~308 ngày tuổi, ~26.9 sao/ngày"
+  starsPerDay: 26.9
+  ageDays: 308
+  pushedAt: "2026-12-10T08:35:12Z"
+  archived: false
+  openIssues: 871
 standoutFeatures:
   - "Bộ cài một lệnh có phát hiện phần cứng, chọn model phù hợp và dựng sẵn nhiều dịch vụ local AI thay vì chỉ ship mỗi chat UI."
   - "Gộp sẵn Open WebUI, workflow automation, RAG/search, voice và image generation trong cùng một control plane."

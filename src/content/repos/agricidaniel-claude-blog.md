@@ -14,14 +14,14 @@ vertical: ["seo", "agency"]
 
 maturity: "rising"
 repoStats:
-  stars: 1578
-  forks: 274
-  note: "~168 ngày tuổi, ~9.4 sao/ngày"
-  starsPerDay: 9.4
-  ageDays: 168
-  pushedAt: "2026-07-23"
+  stars: 3106
+  forks: 524
+  note: "~300 ngày tuổi, ~10.4 sao/ngày"
+  starsPerDay: 10.4
+  ageDays: 300
+  pushedAt: "2026-12-13T10:26:17Z"
   archived: false
-  openIssues: 24
+  openIssues: 3
 standoutFeatures:
   - "Bộ skill lớn: 1 orchestrator + 31 sub-skill, 30 lệnh /blog (write, rewrite, analyze, cluster, multilingual, geo, factcheck...)."
   - "Delivery Contract 5 cổng ép mỗi bản draft phải đạt điểm 90+, đủ định dạng (.md/.html/.pdf/hero), render đúng ở 3 khổ màn hình và link trả 200 mới được giao."
