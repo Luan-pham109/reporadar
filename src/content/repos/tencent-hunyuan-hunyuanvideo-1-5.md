@@ -11,9 +11,14 @@ vertical: ["creative"]
 
 maturity: "rising"
 repoStats:
-  stars: 4498
-  forks: 231
-  note: "~219 ngày tuổi, ~20.5 sao/ngày"
+  stars: 4636
+  forks: 256
+  note: "~389 ngày tuổi, ~11.9 sao/ngày"
+  starsPerDay: 11.9
+  ageDays: 389
+  pushedAt: "2026-04-10T06:14:59Z"
+  archived: false
+  openIssues: 43
 standoutFeatures:
   - "Model 8.3B tham số nhưng README nói vẫn chạy được trên GPU consumer, với mức tối thiểu khoảng 14 GB VRAM khi bật offload."
   - "Hỗ trợ cả text-to-video lẫn image-to-video, kèm pipeline super-resolution để nâng chất lượng lên 1080p."
