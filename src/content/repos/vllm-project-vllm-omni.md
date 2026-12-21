@@ -11,9 +11,14 @@ vertical: ["creative", "agency"]
 
 maturity: "established"
 repoStats:
-  stars: 5287
-  forks: 1173
-  note: "~289 ngày tuổi, ~18.3 sao/ngày"
+  stars: 8443
+  forks: 2430
+  note: "~466 ngày tuổi, ~18.1 sao/ngày"
+  starsPerDay: 18.1
+  ageDays: 466
+  pushedAt: "2026-12-21T08:32:42Z"
+  archived: false
+  openIssues: 2413
 standoutFeatures:
   - "Mở rộng vLLM từ text generation sang text, image, video và audio serving trong cùng framework."
   - "Hỗ trợ cả mô hình autoregressive lẫn diffusion và các pipeline đầu ra không đồng nhất."

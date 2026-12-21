@@ -8,9 +8,14 @@ vertical: ["creative", "agency"]
 
 maturity: "pre-viral"
 repoStats:
-  stars: 3647
-  forks: 326
-  note: "~94 ngày tuổi, ~38.8 sao/ngày"
+  stars: 6808
+  forks: 639
+  note: "~271 ngày tuổi, ~25.1 sao/ngày"
+  starsPerDay: 25.1
+  ageDays: 271
+  pushedAt: "2026-12-21T00:19:05Z"
+  archived: false
+  openIssues: 2
 standoutFeatures:
   - "Repo xử lý nhiều lớp provenance cùng lúc: watermark nhìn thấy được, watermark vô hình như SynthID và metadata như C2PA, EXIF, IPTC."
   - "Có chế độ `identify` để soi watermark inventory và nguồn provenance, không chỉ có phần xóa."

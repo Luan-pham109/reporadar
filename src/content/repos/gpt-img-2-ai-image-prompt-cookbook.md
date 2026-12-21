@@ -17,14 +17,14 @@ vertical: ["ecom", "creative"]
 
 maturity: "rising"
 repoStats:
-  stars: 70
-  forks: 19
-  note: "~53 ngày tuổi, ~1.3 sao/ngày"
-  starsPerDay: 1.3
-  ageDays: 53
-  pushedAt: 2026-06-07T10:24:30Z
+  stars: 116
+  forks: 22
+  note: "~220 ngày tuổi, ~0.5 sao/ngày"
+  starsPerDay: 0.5
+  ageDays: 220
+  pushedAt: "2026-07-16T04:11:21Z"
   archived: false
-  openIssues: 0
+  openIssues: 1
 standoutFeatures:
   - "README liệt kê thư viện prompt theo ngách: 40 prompt thời trang nữ, 34 trẻ em, 10 ảnh main TMĐT, 10 ảnh chụp sản phẩm, 10 bìa Xiaohongshu, 10 poster quảng cáo."
   - "Có file dữ liệu máy đọc được (prompts.zh.json, categories.zh.json, visuals.zh.json) để tái sử dụng làm gallery/phân phối lại."
