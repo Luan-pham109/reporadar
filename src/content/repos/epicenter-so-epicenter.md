@@ -11,14 +11,14 @@ vertical: ["creative"]
 
 maturity: "rising"
 repoStats:
-  stars: 4690
-  forks: 363
-  note: "~1214 ngày tuổi, ~3.9 sao/ngày; vừa có sóng Show HN cho Whispering (591 điểm)"
-  starsPerDay: 3.9
-  ageDays: 1214
-  pushedAt: 2026-07-11T08:34:38Z
+  stars: 4860
+  forks: 394
+  note: "~1376 ngày tuổi, ~3.5 sao/ngày"
+  starsPerDay: 3.5
+  ageDays: 1376
+  pushedAt: "2026-12-20T12:46:12Z"
   archived: false
-  openIssues: 214
+  openIssues: 164
 standoutFeatures:
   - "Whispering là app speech-to-text (SPA) chạy được cả trên trình duyệt lẫn dạng native trong app desktop Epicenter; bấm ghi âm → nói → tuỳ chọn 'transform' transcript → copy hoặc dán thẳng."
   - "Local-first: có thể chạy phiên âm bằng model GGUF ngay trên máy (audio không rời máy), hoặc chọn provider đám mây/tự host tuỳ mức tin cậy bạn muốn."

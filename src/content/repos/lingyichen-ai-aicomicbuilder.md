@@ -8,9 +8,14 @@ vertical: ["creative"]
 
 maturity: "rising"
 repoStats:
-  stars: 1597
-  forks: 275
-  note: "~109 ngày tuổi, ~14.7 sao/ngày"
+  stars: 2026
+  forks: 337
+  note: "~285 ngày tuổi, ~7.1 sao/ngày"
+  starsPerDay: 7.1
+  ageDays: 285
+  pushedAt: "2026-04-27T01:33:05Z"
+  archived: false
+  openIssues: 15
 standoutFeatures:
   - "Nhận kịch bản TXT, DOCX hoặc PDF rồi tự phân tích nhân vật, chia tập và tạo mô tả hình ảnh cho từng nhân vật."
   - "Có luồng tạo bốn góc nhìn nhân vật, storyboard, prompt video, khung đầu/cuối và ghép video có phụ đề."

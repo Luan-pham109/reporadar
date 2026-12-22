@@ -17,9 +17,14 @@ vertical: ["creative", "agency", "ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 7839
-  forks: 710
-  note: "~71 ngày tuổi, ~110.4 sao/ngày"
+  stars: 10400
+  forks: 907
+  note: "~249 ngày tuổi, ~41.8 sao/ngày"
+  starsPerDay: 41.8
+  ageDays: 249
+  pushedAt: "2026-11-28T05:25:10Z"
+  archived: false
+  openIssues: 4
 standoutFeatures:
   - "Kho prompt được cập nhật hằng ngày, có ảnh xem trước và số lượng mẫu rất lớn."
   - "Phủ nhiều nhóm use case như social post, infographic, thumbnail, product marketing và storyboard."
