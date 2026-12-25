@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:33:41.721Z",
+  "generatedAt": "2026-12-25T07:47:20.467Z",
   "args": {
     "days": 365,
     "limit": 60,
@@ -22,13 +22,13 @@
         "fullName": "OpenMontageInc/OpenMontage",
         "url": "https://github.com/OpenMontageInc/OpenMontage",
         "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-        "stars": 90738,
+        "stars": 90936,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 90738",
-          "⭐ 90738"
+          "⭐ 90936",
+          "⭐ 90936"
         ],
         "signalUrls": [],
         "points": 0,
@@ -45,12 +45,12 @@
         "github": {
           "fullName": "OpenMontageInc/OpenMontage",
           "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-          "stars": 90738,
-          "forks": 12412,
+          "stars": 90936,
+          "forks": 12447,
           "createdAt": "2026-03-29T15:23:22Z",
-          "ageDays": 270,
-          "starsPerDay": 336.1,
-          "pushedAt": "2026-12-24T04:35:50Z",
+          "ageDays": 271,
+          "starsPerDay": 335.6,
+          "pushedAt": "2026-12-24T17:43:12Z",
           "archived": false,
           "openIssues": 419,
           "topics": [
@@ -100,7 +100,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "90738 sao, 12412 fork, ~336.1 sao/ngày, 270 ngày tuổi"
+            "90936 sao, 12447 fork, ~335.6 sao/ngày, 271 ngày tuổi"
           ]
         }
       },
@@ -130,12 +130,12 @@
         "fullName": "coreyhaines31/marketingskills",
         "url": "https://github.com/coreyhaines31/marketingskills",
         "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-        "stars": 68185,
+        "stars": 68352,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 68185"
+          "⭐ 68352"
         ],
         "signalUrls": [],
         "points": 0,
@@ -152,14 +152,14 @@
         "github": {
           "fullName": "coreyhaines31/marketingskills",
           "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-          "stars": 68185,
-          "forks": 10217,
+          "stars": 68352,
+          "forks": 10246,
           "createdAt": "2026-01-15T19:45:23Z",
-          "ageDays": 342,
-          "starsPerDay": 199.4,
+          "ageDays": 344,
+          "starsPerDay": 198.7,
           "pushedAt": "2026-12-22T00:21:22Z",
           "archived": false,
-          "openIssues": 82,
+          "openIssues": 94,
           "topics": [
             "agent-skills",
             "ai-agents",
@@ -223,7 +223,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Đang được bàn ở HN/Reddit",
-            "68185 sao, 10217 fork, ~199.4 sao/ngày, 342 ngày tuổi"
+            "68352 sao, 10246 fork, ~198.7 sao/ngày, 344 ngày tuổi"
           ]
         }
       },
@@ -237,12 +237,12 @@
         "fullName": "hypit-ai/hypit",
         "url": "https://github.com/hypit-ai/hypit",
         "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-        "stars": 33402,
+        "stars": 33484,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 33402"
+          "⭐ 33484"
         ],
         "signalUrls": [],
         "points": 0,
@@ -259,14 +259,14 @@
         "github": {
           "fullName": "hypit-ai/hypit",
           "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-          "stars": 33402,
-          "forks": 4014,
+          "stars": 33484,
+          "forks": 4022,
           "createdAt": "2026-07-29T18:49:19Z",
-          "ageDays": 148,
-          "starsPerDay": 225.7,
-          "pushedAt": "2026-12-24T05:32:48Z",
+          "ageDays": 149,
+          "starsPerDay": 224.7,
+          "pushedAt": "2026-12-24T12:01:47Z",
           "archived": false,
-          "openIssues": 145,
+          "openIssues": 144,
           "topics": [
             "agentic-ai",
             "ai",
@@ -315,7 +315,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "33402 sao, 4014 fork, ~225.7 sao/ngày, 148 ngày tuổi"
+            "33484 sao, 4022 fork, ~224.7 sao/ngày, 149 ngày tuổi"
           ]
         }
       },
@@ -370,8 +370,8 @@
           "stars": 17478,
           "forks": 1753,
           "createdAt": "2026-04-18T11:22:14Z",
-          "ageDays": 250,
-          "starsPerDay": 69.9,
+          "ageDays": 251,
+          "starsPerDay": 69.6,
           "pushedAt": "2026-07-18T06:23:28Z",
           "archived": false,
           "openIssues": 6,
@@ -423,7 +423,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "17478 sao, 1753 fork, ~69.9 sao/ngày, 250 ngày tuổi"
+            "17478 sao, 1753 fork, ~69.6 sao/ngày, 251 ngày tuổi"
           ]
         }
       },
@@ -453,12 +453,12 @@
         "fullName": "doorlessai/stickman-video-director",
         "url": "https://github.com/doorlessai/stickman-video-director",
         "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-        "stars": 13427,
+        "stars": 13810,
         "sources": [
           "github-search"
         ],
         "signals": [
-          "⭐ 13427"
+          "⭐ 13810"
         ],
         "signalUrls": [],
         "points": 0,
@@ -476,11 +476,11 @@
         "github": {
           "fullName": "doorlessai/stickman-video-director",
           "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-          "stars": 13427,
-          "forks": 2212,
+          "stars": 13810,
+          "forks": 2264,
           "createdAt": "2026-08-03T07:44:33Z",
-          "ageDays": 143,
-          "starsPerDay": 93.9,
+          "ageDays": 144,
+          "starsPerDay": 95.9,
           "pushedAt": "2026-12-24T03:15:29Z",
           "archived": false,
           "openIssues": 0,
@@ -532,7 +532,7 @@
           "maturitySuggestion": "established",
           "reasons": [
             "Chưa thấy bàn ở HN/Reddit (nguồn thủ công có thể bỏ sót)",
-            "13427 sao, 2212 fork, ~93.9 sao/ngày, 143 ngày tuổi"
+            "13810 sao, 2264 fork, ~95.9 sao/ngày, 144 ngày tuổi"
           ]
         }
       },
@@ -554,7 +554,7 @@
           "caption": ""
         }
       ],
-      "score": 1771.35
+      "score": 1790.5
     }
   ]
 }
