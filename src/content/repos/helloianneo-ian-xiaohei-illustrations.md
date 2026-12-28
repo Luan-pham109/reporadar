@@ -17,9 +17,14 @@ vertical: ["creative", "agency"]
 
 maturity: "rising"
 repoStats:
-  stars: 6270
-  forks: 749
-  note: "~30 ngày tuổi, ~209 sao/ngày"
+  stars: 13684
+  forks: 1580
+  note: "~214 ngày tuổi, ~63.9 sao/ngày"
+  starsPerDay: 63.9
+  ageDays: 214
+  pushedAt: "2026-12-15T02:45:00Z"
+  archived: false
+  openIssues: 21
 standoutFeatures:
   - "Không phải prompt minh họa chung chung mà là skill chuyên cho ảnh cài trong thân bài viết."
   - "Giữ một visual language rất rõ: nền trắng, nét tay đen, ít màu nhấn và nhân vật Xiaohei tham gia vào hành động chính."

@@ -8,9 +8,14 @@ vertical: ["creative", "ecom"]
 
 maturity: "rising"
 repoStats:
-  stars: 586
-  forks: 80
-  note: "~20 ngày tuổi, ~29.3 sao/ngày"
+  stars: 754
+  forks: 126
+  note: "~203 ngày tuổi, ~3.7 sao/ngày"
+  starsPerDay: 3.7
+  ageDays: 203
+  pushedAt: "2026-12-26T01:52:56Z"
+  archived: false
+  openIssues: 3
 standoutFeatures:
   - "WebUI FastAPI cho GPT-image-2, kèm CLI để tự động hóa tác vụ tạo ảnh."
   - "Có public gallery, ảnh tham chiếu gần đây, color chip, prompt snippet chip và prompt template."

@@ -17,9 +17,14 @@ vertical: ["creative", "ecom"]
 
 maturity: "established"
 repoStats:
-  stars: 23265
-  forks: 2585
-  note: "~89 ngày tuổi, ~261.4 sao/ngày"
+  stars: 91526
+  forks: 12545
+  note: "~274 ngày tuổi, ~334 sao/ngày"
+  starsPerDay: 334
+  ageDays: 274
+  pushedAt: "2026-12-24T17:43:12Z"
+  archived: false
+  openIssues: 456
 standoutFeatures:
   - "Có 12 pipeline, 52 tool và hơn 500 agent skill cho sản xuất video."
   - "Biến AI coding assistant thành một studio dựng video có thể gọi ffmpeg, TTS, image generation và video generation."
