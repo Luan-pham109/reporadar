@@ -8,9 +8,14 @@ vertical: ["creative", "agency"]
 # Pre-viral: CÓ. ~790 sao, mới ~23 ngày tuổi, Show HN 25/06 đang nóng (229▲/111💬), chưa lên GitHub Trending.
 maturity: "pre-viral"
 repoStats:
-  stars: 790
-  forks: 23
-  note: "~23 ngày tuổi, ~34 sao/ngày"
+  stars: 5066
+  forks: 350
+  note: "~208 ngày tuổi, ~24.4 sao/ngày"
+  starsPerDay: 24.4
+  ageDays: 208
+  pushedAt: "2026-12-28T09:34:57Z"
+  archived: false
+  openIssues: 55
 standoutFeatures:
   - "AI-native: Claude/Codex/Cursor đọc–sửa note trực tiếp trong vault của bạn."
   - "Lưu dạng markdown/git — bạn sở hữu dữ liệu, không khoá vendor."

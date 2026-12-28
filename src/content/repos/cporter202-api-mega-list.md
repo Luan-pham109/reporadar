@@ -14,9 +14,14 @@ vertical: ["agency", "ecom", "seo"]
 
 maturity: "rising"
 repoStats:
-  stars: 6845
-  forks: 1312
-  note: "~199 ngày tuổi, ~34.4 sao/ngày"
+  stars: 8595
+  forks: 1675
+  note: "~384 ngày tuổi, ~22.4 sao/ngày"
+  starsPerDay: 22.4
+  ageDays: 384
+  pushedAt: "2026-12-24T18:39:21Z"
+  archived: false
+  openIssues: 28
 standoutFeatures:
   - "Tập hợp hơn 10.000 API trong một repo, phù hợp để bắt đầu shortlist rất nhanh."
   - "Phủ nhiều nhóm bài toán như automation, ecommerce, lead generation, social media, scraping và data collection."
